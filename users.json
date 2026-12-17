@@ -1,0 +1,8 @@
+[
+  {
+    "username": "admin",
+    "email": "",
+    "name": "Administrador",
+    "passwordHash": "scrypt$b648945372a5f78afb352c978456e978$8c4daec4f6557492b9be14c2ff644fb1031f6bf08db4838db4af103acbcb732935c0f7115985acc4711d52a6967c5bf218a64a79eb5ae2bab3e535db3865743c"
+  }
+]
